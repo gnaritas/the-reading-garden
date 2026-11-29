@@ -1,0 +1,9 @@
+{
+  "name": "the-reading-garden-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "The Reading Garden — Olathe, KS — independent book, plant & gift store (template v2)",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" }
+}
